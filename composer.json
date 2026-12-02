@@ -1,0 +1,15 @@
+{
+    "name": "sap31/ejercicio1-cita-autoload-php",
+    "autoload": {
+        "psr-4": {
+            "\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Santiago",
+            "email": "santiagopaloaguilar@gmail.com"
+        }
+    ],
+    "require": {}
+}
